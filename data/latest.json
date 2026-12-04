@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:09:21.468Z",
+  "updatedAt": "2026-12-04T14:43:08.534Z",
   "products": {
     "sony-wh1000xm5": [
       {
@@ -17,7 +17,7 @@
         "currency": "EUR",
         "inStock": true,
         "source": "json-ld",
-        "ts": "2026-12-03T07:08:44.228Z",
+        "ts": "2026-12-04T14:42:34.498Z",
         "productId": "sony-wh1000xm5",
         "shop": "expert",
         "url": "https://www.expert.nl/sony-wh-1000xm5-zwart-372606928"
@@ -27,7 +27,7 @@
         "currency": "EUR",
         "inStock": true,
         "source": "json-ld",
-        "ts": "2026-12-03T07:08:44.228Z",
+        "ts": "2026-12-04T14:42:34.498Z",
         "productId": "sony-wh1000xm5",
         "shop": "coolblue",
         "url": "https://www.coolblue.nl/product/905648/sony-wh-1000xm5-black.html"
